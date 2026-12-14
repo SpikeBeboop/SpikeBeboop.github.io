@@ -9,10 +9,12 @@
 <meta name="keywords" content="Hermes Agent, AI Agent, Skill, Agent 工程, Prompt Engineering">
 <meta name="description" content="
 适用对象：想理解、编写、安装、调用、维护 Hermes Agent Skills 的用户或开发者。
-依据来源：Hermes 官方文档 Skills System、Creating Skills，以及本机 Hermes 源码中的 tools/skills_tool.py、tools/skill_manager_tool.py、agent/skill_commands.py、agent/prompt_builder.py、agent/skill_utils.py、agent/skill_preprocessing.py。">
+依据来源：Hermes 官方文档 Skills System、Creating Skills，以及本机 Hermes 源码中的 tools/skills_tool.py、tools/skill_manager_tool.py、agent/skill_commands.py、agent/prompt_builder.py、agent/skill_utils.py、agent/skill_preprocessing.py。
+核心结论：Skill 是 Hermes 的“按需加载的程序性知识”，不是工具本身；它通过 Markdown &#43; YAML frontmatter 描述何时使用、怎么做、有哪些坑、如何验证，并可附带 references/templates/scripts/assets 等支持文件。
+">
 <meta name="author" content="念念">
 <link rel="canonical" href="https://blog.nuonian.top/2026/06/hermes-agent-skill-system/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.d9aaa8612eece03864ad262f96ef59e994f1c94586b18f19cdb42c1bccada91a.css" integrity="sha256-2aqoYS7s4DhkrSYvlu9Z6ZTxyUWGsY8ZzbQsG8ytqRo=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.4a455d3f8f7c4326d3afb2552c181fce340ded2c4b8133373ec853b171497e07.css" integrity="sha256-SkVdP498QybTr7JVLBgfzjQN7SxLgTM3PshTsXFJfgc=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://blog.nuonian.top/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://blog.nuonian.top/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://blog.nuonian.top/favicon-32x32.png">
@@ -78,7 +80,8 @@
   <meta property="og:site_name" content="念念的博客">
   <meta property="og:title" content="Hermes Agent Skill 系统说明文档">
   <meta property="og:description" content="适用对象：想理解、编写、安装、调用、维护 Hermes Agent Skills 的用户或开发者。
-依据来源：Hermes 官方文档 Skills System、Creating Skills，以及本机 Hermes 源码中的 tools/skills_tool.py、tools/skill_manager_tool.py、agent/skill_commands.py、agent/prompt_builder.py、agent/skill_utils.py、agent/skill_preprocessing.py。">
+依据来源：Hermes 官方文档 Skills System、Creating Skills，以及本机 Hermes 源码中的 tools/skills_tool.py、tools/skill_manager_tool.py、agent/skill_commands.py、agent/prompt_builder.py、agent/skill_utils.py、agent/skill_preprocessing.py。
+核心结论：Skill 是 Hermes 的“按需加载的程序性知识”，不是工具本身；它通过 Markdown &#43; YAML frontmatter 描述何时使用、怎么做、有哪些坑、如何验证，并可附带 references/templates/scripts/assets 等支持文件。">
   <meta property="og:locale" content="zh_cn">
   <meta property="og:type" content="article">
     <meta property="article:section" content="posts">
@@ -97,7 +100,8 @@
   <meta name="twitter:image" content="https://blog.nuonian.top/images/author.jpg">
   <meta name="twitter:title" content="Hermes Agent Skill 系统说明文档">
   <meta name="twitter:description" content="适用对象：想理解、编写、安装、调用、维护 Hermes Agent Skills 的用户或开发者。
-依据来源：Hermes 官方文档 Skills System、Creating Skills，以及本机 Hermes 源码中的 tools/skills_tool.py、tools/skill_manager_tool.py、agent/skill_commands.py、agent/prompt_builder.py、agent/skill_utils.py、agent/skill_preprocessing.py。">
+依据来源：Hermes 官方文档 Skills System、Creating Skills，以及本机 Hermes 源码中的 tools/skills_tool.py、tools/skill_manager_tool.py、agent/skill_commands.py、agent/prompt_builder.py、agent/skill_utils.py、agent/skill_preprocessing.py。
+核心结论：Skill 是 Hermes 的“按需加载的程序性知识”，不是工具本身；它通过 Markdown &#43; YAML frontmatter 描述何时使用、怎么做、有哪些坑、如何验证，并可附带 references/templates/scripts/assets 等支持文件。">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -839,8 +843,8 @@
 <h3 id="61-最小合法格式">6.1 最小合法格式<a hidden class="anchor" aria-hidden="true" href="#61-最小合法格式">#</a></h3>
 <p><code>SKILL.md</code> 必须从 YAML frontmatter 开始，不能有前导空行或 BOM。</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span>---
-</span></span><span style="display:flex;"><span>name: my-skill
-</span></span><span style="display:flex;"><span>description: Brief description of what this skill does
+</span></span><span style="display:flex;"><span><span style="color:#f92672">name</span>: <span style="color:#ae81ff">my-skill</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">description</span>: <span style="color:#ae81ff">Brief description of what this skill does</span>
 </span></span><span style="display:flex;"><span>---
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span># My Skill
@@ -982,7 +986,7 @@
 <li>不超过 1024 字符。</li>
 </ul>
 <p>好例子：</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">description: Use when operating GitHub end-to-end</span>: <span style="color:#ae81ff">authentication, repositories, pull requests, code reviews, issues, and CI/CD with gh CLI and git via terminal.</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">description</span>: <span style="color:#f92672">Use when operating GitHub end-to-end</span>: <span style="color:#ae81ff">authentication, repositories, pull requests, code reviews, issues, and CI/CD with gh CLI and git via terminal.</span>
 </span></span></code></pre></div><p>差例子：</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span><span style="color:#f92672">description</span>: <span style="color:#ae81ff">GitHub stuff.</span>
 </span></span></code></pre></div><h3 id="65-platforms-平台限制">6.5 platforms 平台限制<a hidden class="anchor" aria-hidden="true" href="#65-platforms-平台限制">#</a></h3>
@@ -1827,16 +1831,16 @@ skills:
 <hr>
 <h2 id="21-创建高质量-skill-的推荐模板">21. 创建高质量 Skill 的推荐模板<a hidden class="anchor" aria-hidden="true" href="#21-创建高质量-skill-的推荐模板">#</a></h2>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span>---
-</span></span><span style="display:flex;"><span>name: example-workflow
-</span></span><span style="display:flex;"><span>description: Use when performing &lt;task class&gt;. Provides &lt;main procedure&gt;, &lt;failure handling&gt;, and &lt;verification&gt;.
-</span></span><span style="display:flex;"><span>version: 1.0.0
-</span></span><span style="display:flex;"><span>author: Hermes Agent
-</span></span><span style="display:flex;"><span>license: MIT
-</span></span><span style="display:flex;"><span>platforms: [linux, macos]
-</span></span><span style="display:flex;"><span>metadata:
-</span></span><span style="display:flex;"><span>  hermes:
-</span></span><span style="display:flex;"><span>    tags: [example, workflow]
-</span></span><span style="display:flex;"><span>    related_skills: []
+</span></span><span style="display:flex;"><span><span style="color:#f92672">name</span>: <span style="color:#ae81ff">example-workflow</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">description</span>: <span style="color:#ae81ff">Use when performing &lt;task class&gt;. Provides &lt;main procedure&gt;, &lt;failure handling&gt;, and &lt;verification&gt;.</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">version</span>: <span style="color:#ae81ff">1.0.0</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">author</span>: <span style="color:#ae81ff">Hermes Agent</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">license</span>: <span style="color:#ae81ff">MIT</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">platforms</span>: [<span style="color:#ae81ff">linux, macos]</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">metadata</span>:
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">hermes</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">tags</span>: [<span style="color:#ae81ff">example, workflow]</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">related_skills</span>: []
 </span></span><span style="display:flex;"><span>---
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span># Example Workflow
@@ -2011,16 +2015,16 @@ skills:
 </span></span><span style="display:flex;"><span>    └── taxonomy.md
 </span></span></code></pre></div><p><code>SKILL.md</code>：</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span>---
-</span></span><span style="display:flex;"><span>name: hugo-post-authoring
-</span></span><span style="display:flex;"><span>description: Use when creating or editing Hugo blog posts. Enforces front matter, target section routing, Markdown structure, and final path reporting.
-</span></span><span style="display:flex;"><span>version: 1.0.0
-</span></span><span style="display:flex;"><span>author: Hermes Agent
-</span></span><span style="display:flex;"><span>license: MIT
-</span></span><span style="display:flex;"><span>platforms: [linux, macos]
-</span></span><span style="display:flex;"><span>metadata:
-</span></span><span style="display:flex;"><span>  hermes:
-</span></span><span style="display:flex;"><span>    tags: [hugo, blog, markdown, writing]
-</span></span><span style="display:flex;"><span>    related_skills: [hugo-blog-authoring, writing-and-editing-workflows]
+</span></span><span style="display:flex;"><span><span style="color:#f92672">name</span>: <span style="color:#ae81ff">hugo-post-authoring</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">description</span>: <span style="color:#ae81ff">Use when creating or editing Hugo blog posts. Enforces front matter, target section routing, Markdown structure, and final path reporting.</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">version</span>: <span style="color:#ae81ff">1.0.0</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">author</span>: <span style="color:#ae81ff">Hermes Agent</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">license</span>: <span style="color:#ae81ff">MIT</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">platforms</span>: [<span style="color:#ae81ff">linux, macos]</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">metadata</span>:
+</span></span><span style="display:flex;"><span>  <span style="color:#f92672">hermes</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">tags</span>: [<span style="color:#ae81ff">hugo, blog, markdown, writing]</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#f92672">related_skills</span>: [<span style="color:#ae81ff">hugo-blog-authoring, writing-and-editing-workflows]</span>
 </span></span><span style="display:flex;"><span>---
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span># Hugo Post Authoring
@@ -2219,22 +2223,34 @@ skills:
             menu.scrollLeft = parseInt(scrollPosition, 10);
         }
         
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -2246,14 +2262,20 @@ skills:
 </script>
 <script>
     var toplink = document.getElementById("top-link");
-    window.onscroll = function () {
-        const scrollThreshold = window.innerHeight;
-        if (document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold) {
-            toplink.classList.remove("hidden");
-        } else {
-            toplink.classList.add("hidden");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>

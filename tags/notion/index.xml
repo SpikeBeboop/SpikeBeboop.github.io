@@ -64,7 +64,11 @@
 &lt;p&gt;请先注册并登录Github&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;点击下方链接，一键Fork项目&lt;/p&gt;</description>
+&lt;p&gt;点击下方链接，一键Fork项目&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/notionnext-org/NotionNext/fork&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;复刻项目&lt;/a&gt;
+&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
   </channel>
 </rss>

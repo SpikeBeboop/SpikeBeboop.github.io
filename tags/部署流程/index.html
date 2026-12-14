@@ -10,7 +10,7 @@
 <meta name="description" content="念念的个人技术博客，记录前端、后端、数据库、Linux、Git、游戏开发与个人效率工具实践。">
 <meta name="author" content="念念">
 <link rel="canonical" href="https://blog.nuonian.top/tags/%E9%83%A8%E7%BD%B2%E6%B5%81%E7%A8%8B/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.d9aaa8612eece03864ad262f96ef59e994f1c94586b18f19cdb42c1bccada91a.css" integrity="sha256-2aqoYS7s4DhkrSYvlu9Z6ZTxyUWGsY8ZzbQsG8ytqRo=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.4a455d3f8f7c4326d3afb2552c181fce340ded2c4b8133373ec853b171497e07.css" integrity="sha256-SkVdP498QybTr7JVLBgfzjQN7SxLgTM3PshTsXFJfgc=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://blog.nuonian.top/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="https://blog.nuonian.top/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://blog.nuonian.top/favicon-32x32.png">
@@ -197,7 +197,7 @@
 复制页面ID 页面ID在您的共享连接中，域名中间的一串32位字母与数字
 二、复制源代码 请先注册并登录Github
 点击下方链接，一键Fork项目
-...</p>
+复刻项目...</p>
   </div>
   <footer class="entry-footer"><span title='2026-05-21 09:06:33 +0800 +0800'>2026-05-21</span>&nbsp;·&nbsp;<span title='2026-05-22 17:38:38 +0800 +0800'>Updated:&nbsp;2026-05-22</span>&nbsp;·&nbsp;1 分钟&nbsp;·&nbsp;382 字&nbsp;·&nbsp;念念&nbsp;·&nbsp;<a href="https://blog.nuonian.top/categories/%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B/">系统教程</a></footer>
   <a class="entry-link" aria-label="post link to Vercel部署NotionNext" href="https://blog.nuonian.top/2026/05/notion-next-blog-setup/"></a>
@@ -236,22 +236,34 @@
             menu.scrollLeft = parseInt(scrollPosition, 10);
         }
         
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener("click", function (e) {
             e.preventDefault();
             var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
             if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                target.scrollIntoView({
                     behavior: "smooth"
                 });
             } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+                target.scrollIntoView();
             }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
             if (id === "top") {
                 history.replaceState(null, null, " ");
             } else {
@@ -263,14 +275,20 @@
 </script>
 <script>
     var toplink = document.getElementById("top-link");
-    window.onscroll = function () {
-        const scrollThreshold = window.innerHeight;
-        if (document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold) {
-            toplink.classList.remove("hidden");
-        } else {
-            toplink.classList.add("hidden");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
         }
-    };
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
 
 </script>
 <script>
