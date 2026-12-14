@@ -11,7 +11,7 @@
     </image>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 22 Jun 2026 11:52:07 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:22:02 +0800</lastBuildDate>
     <atom:link href="https://blog.nuonian.top/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hermes Agent Skill 系统说明文档</title>
@@ -512,9 +512,9 @@ uv.lock
     </item>
     <item>
       <title>WSL自用配置</title>
-      <link>https://blog.nuonian.top/2025/09/wsl%E8%87%AA%E7%94%A8%E9%85%8D%E7%BD%AE/</link>
+      <link>https://blog.nuonian.top/2025/09/wsl-personal-setup/</link>
       <pubDate>Thu, 04 Sep 2025 22:20:12 +0800</pubDate>
-      <guid>https://blog.nuonian.top/2025/09/wsl%E8%87%AA%E7%94%A8%E9%85%8D%E7%BD%AE/</guid>
+      <guid>https://blog.nuonian.top/2025/09/wsl-personal-setup/</guid>
       <description>&lt;h2 id=&#34;rokcylinux-10-安装&#34;&gt;RokcyLinux 10 安装&lt;/h2&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;wsl --import RockyLinux-10 ./RockyLinux-10 F:&lt;span style=&#34;color:#ae81ff&#34;&gt;\D&lt;/span&gt;ownloads&lt;span style=&#34;color:#ae81ff&#34;&gt;\R&lt;/span&gt;ocky-10-WSL-Base.latest.x86_64.wsl --version &lt;span style=&#34;color:#ae81ff&#34;&gt;2&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;软件包配置&#34;&gt;软件包配置&lt;/h2&gt;

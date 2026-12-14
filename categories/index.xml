@@ -13,31 +13,24 @@
     <language>zh-cn</language>
     <atom:link href="https://blog.nuonian.top/categories/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>AI Agent 开发</title>
-      <link>https://blog.nuonian.top/categories/ai-agent-%E5%BC%80%E5%8F%91/</link>
-      <pubDate>Mon, 22 Jun 2026 10:37:59 +0800</pubDate>
-      <guid>https://blog.nuonian.top/categories/ai-agent-%E5%BC%80%E5%8F%91/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>学习路线</title>
-      <link>https://blog.nuonian.top/categories/%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF/</link>
-      <pubDate>Thu, 18 Jun 2026 10:03:20 +0800</pubDate>
-      <guid>https://blog.nuonian.top/categories/%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>DevOps</title>
-      <link>https://blog.nuonian.top/categories/devops/</link>
-      <pubDate>Thu, 11 Jun 2026 11:06:12 +0800</pubDate>
-      <guid>https://blog.nuonian.top/categories/devops/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>开发技术</title>
       <link>https://blog.nuonian.top/categories/%E5%BC%80%E5%8F%91%E6%8A%80%E6%9C%AF/</link>
-      <pubDate>Fri, 29 May 2026 16:58:59 +0800</pubDate>
+      <pubDate>Mon, 22 Jun 2026 10:37:59 +0800</pubDate>
       <guid>https://blog.nuonian.top/categories/%E5%BC%80%E5%8F%91%E6%8A%80%E6%9C%AF/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>资源整理</title>
+      <link>https://blog.nuonian.top/categories/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86/</link>
+      <pubDate>Thu, 18 Jun 2026 10:03:20 +0800</pubDate>
+      <guid>https://blog.nuonian.top/categories/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>运维部署</title>
+      <link>https://blog.nuonian.top/categories/%E8%BF%90%E7%BB%B4%E9%83%A8%E7%BD%B2/</link>
+      <pubDate>Thu, 11 Jun 2026 11:06:12 +0800</pubDate>
+      <guid>https://blog.nuonian.top/categories/%E8%BF%90%E7%BB%B4%E9%83%A8%E7%BD%B2/</guid>
       <description></description>
     </item>
     <item>

@@ -13,17 +13,17 @@
     <language>zh-cn</language>
     <atom:link href="https://blog.nuonian.top/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Agent 工程</title>
-      <link>https://blog.nuonian.top/tags/agent-%E5%B7%A5%E7%A8%8B/</link>
+      <title>Agent</title>
+      <link>https://blog.nuonian.top/tags/agent/</link>
       <pubDate>Mon, 22 Jun 2026 10:37:59 +0800</pubDate>
-      <guid>https://blog.nuonian.top/tags/agent-%E5%B7%A5%E7%A8%8B/</guid>
+      <guid>https://blog.nuonian.top/tags/agent/</guid>
       <description></description>
     </item>
     <item>
-      <title>AI Agent</title>
-      <link>https://blog.nuonian.top/tags/ai-agent/</link>
+      <title>AI</title>
+      <link>https://blog.nuonian.top/tags/ai/</link>
       <pubDate>Mon, 22 Jun 2026 10:37:59 +0800</pubDate>
-      <guid>https://blog.nuonian.top/tags/ai-agent/</guid>
+      <guid>https://blog.nuonian.top/tags/ai/</guid>
       <description></description>
     </item>
     <item>
@@ -34,10 +34,17 @@
       <description></description>
     </item>
     <item>
-      <title>Prompt Engineering</title>
-      <link>https://blog.nuonian.top/tags/prompt-engineering/</link>
+      <title>LLM</title>
+      <link>https://blog.nuonian.top/tags/llm/</link>
       <pubDate>Mon, 22 Jun 2026 10:37:59 +0800</pubDate>
-      <guid>https://blog.nuonian.top/tags/prompt-engineering/</guid>
+      <guid>https://blog.nuonian.top/tags/llm/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Prompt</title>
+      <link>https://blog.nuonian.top/tags/prompt/</link>
+      <pubDate>Mon, 22 Jun 2026 10:37:59 +0800</pubDate>
+      <guid>https://blog.nuonian.top/tags/prompt/</guid>
       <description></description>
     </item>
     <item>
@@ -48,24 +55,10 @@
       <description></description>
     </item>
     <item>
-      <title>Agent Engineering</title>
-      <link>https://blog.nuonian.top/tags/agent-engineering/</link>
-      <pubDate>Thu, 18 Jun 2026 10:03:20 +0800</pubDate>
-      <guid>https://blog.nuonian.top/tags/agent-engineering/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Harness</title>
       <link>https://blog.nuonian.top/tags/harness/</link>
       <pubDate>Thu, 18 Jun 2026 10:03:20 +0800</pubDate>
       <guid>https://blog.nuonian.top/tags/harness/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>LLM</title>
-      <link>https://blog.nuonian.top/tags/llm/</link>
-      <pubDate>Thu, 18 Jun 2026 10:03:20 +0800</pubDate>
-      <guid>https://blog.nuonian.top/tags/llm/</guid>
       <description></description>
     </item>
     <item>
@@ -80,6 +73,13 @@
       <link>https://blog.nuonian.top/tags/tool-calling/</link>
       <pubDate>Thu, 18 Jun 2026 10:03:20 +0800</pubDate>
       <guid>https://blog.nuonian.top/tags/tool-calling/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>学习路线</title>
+      <link>https://blog.nuonian.top/tags/%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF/</link>
+      <pubDate>Thu, 18 Jun 2026 10:03:20 +0800</pubDate>
+      <guid>https://blog.nuonian.top/tags/%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF/</guid>
       <description></description>
     </item>
     <item>
@@ -181,10 +181,17 @@
       <description></description>
     </item>
     <item>
-      <title>部署流程</title>
-      <link>https://blog.nuonian.top/tags/%E9%83%A8%E7%BD%B2%E6%B5%81%E7%A8%8B/</link>
+      <title>部署</title>
+      <link>https://blog.nuonian.top/tags/%E9%83%A8%E7%BD%B2/</link>
       <pubDate>Thu, 21 May 2026 09:06:33 +0800</pubDate>
-      <guid>https://blog.nuonian.top/tags/%E9%83%A8%E7%BD%B2%E6%B5%81%E7%A8%8B/</guid>
+      <guid>https://blog.nuonian.top/tags/%E9%83%A8%E7%BD%B2/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>.Gitignore</title>
+      <link>https://blog.nuonian.top/tags/.gitignore/</link>
+      <pubDate>Tue, 02 Dec 2025 11:33:51 +0800</pubDate>
+      <guid>https://blog.nuonian.top/tags/.gitignore/</guid>
       <description></description>
     </item>
     <item>
@@ -192,6 +199,13 @@
       <link>https://blog.nuonian.top/tags/git/</link>
       <pubDate>Tue, 02 Dec 2025 11:33:51 +0800</pubDate>
       <guid>https://blog.nuonian.top/tags/git/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>模板</title>
+      <link>https://blog.nuonian.top/tags/%E6%A8%A1%E6%9D%BF/</link>
+      <pubDate>Tue, 02 Dec 2025 11:33:51 +0800</pubDate>
+      <guid>https://blog.nuonian.top/tags/%E6%A8%A1%E6%9D%BF/</guid>
       <description></description>
     </item>
     <item>
@@ -209,6 +223,13 @@
       <description></description>
     </item>
     <item>
+      <title>Shell</title>
+      <link>https://blog.nuonian.top/tags/shell/</link>
+      <pubDate>Thu, 04 Sep 2025 22:20:12 +0800</pubDate>
+      <guid>https://blog.nuonian.top/tags/shell/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>WSL</title>
       <link>https://blog.nuonian.top/tags/wsl/</link>
       <pubDate>Thu, 04 Sep 2025 22:20:12 +0800</pubDate>
@@ -216,10 +237,10 @@
       <description></description>
     </item>
     <item>
-      <title>环境配置</title>
-      <link>https://blog.nuonian.top/tags/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE/</link>
+      <title>环境搭建</title>
+      <link>https://blog.nuonian.top/tags/%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/</link>
       <pubDate>Thu, 04 Sep 2025 22:20:12 +0800</pubDate>
-      <guid>https://blog.nuonian.top/tags/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE/</guid>
+      <guid>https://blog.nuonian.top/tags/%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/</guid>
       <description></description>
     </item>
   </channel>
