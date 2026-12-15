@@ -2,6 +2,78 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://blog.nuonian.top/tags/cli/</loc>
+    <lastmod>2026-12-15T17:20:33+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog.nuonian.top/tags/linux/</loc>
+    <lastmod>2026-12-15T17:20:33+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog.nuonian.top/tags/node.js/</loc>
+    <lastmod>2026-12-15T17:20:33+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog.nuonian.top/tags/nvm/</loc>
+    <lastmod>2026-12-15T17:20:33+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog.nuonian.top/2026/12/nvm-usage-guide/</loc>
+    <lastmod>2026-12-15T17:20:33+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog.nuonian.top/posts/</loc>
+    <lastmod>2026-12-15T17:20:33+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog.nuonian.top/tags/windows/</loc>
+    <lastmod>2026-12-15T17:20:33+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog.nuonian.top/tags/wsl/</loc>
+    <lastmod>2026-12-15T17:20:33+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog.nuonian.top/series/%E4%B8%AA%E4%BA%BA%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE/</loc>
+    <lastmod>2026-12-15T17:20:33+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog.nuonian.top/tags/%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/</loc>
+    <lastmod>2026-12-15T17:20:33+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog.nuonian.top/</loc>
+    <lastmod>2026-12-15T17:20:33+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog.nuonian.top/categories/%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B/</loc>
+    <lastmod>2026-12-15T17:20:33+08:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog.nuonian.top/tags/agent/</loc>
     <lastmod>2026-12-14T13:22:02+08:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -32,12 +104,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://blog.nuonian.top/posts/</loc>
-    <lastmod>2026-12-14T13:22:02+08:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://blog.nuonian.top/tags/prompt/</loc>
     <lastmod>2026-12-14T13:17:16+08:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -52,12 +118,6 @@
   <url>
     <loc>https://blog.nuonian.top/categories/%E5%BC%80%E5%8F%91%E6%8A%80%E6%9C%AF/</loc>
     <lastmod>2026-12-14T13:17:16+08:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://blog.nuonian.top/</loc>
-    <lastmod>2026-12-14T13:22:02+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -248,12 +308,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://blog.nuonian.top/categories/%E7%B3%BB%E7%BB%9F%E6%95%99%E7%A8%8B/</loc>
-    <lastmod>2026-12-14T13:22:02+08:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://blog.nuonian.top/tags/.gitignore/</loc>
     <lastmod>2026-12-14T13:17:16+08:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -284,37 +338,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://blog.nuonian.top/tags/linux/</loc>
-    <lastmod>2026-12-14T13:22:02+08:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://blog.nuonian.top/tags/shell/</loc>
     <lastmod>2026-12-14T13:22:02+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://blog.nuonian.top/tags/wsl/</loc>
-    <lastmod>2026-12-14T13:22:02+08:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://blog.nuonian.top/2025/09/wsl-personal-setup/</loc>
-    <lastmod>2026-12-14T13:22:02+08:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://blog.nuonian.top/series/%E4%B8%AA%E4%BA%BA%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE/</loc>
-    <lastmod>2026-12-14T13:22:02+08:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://blog.nuonian.top/tags/%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/</loc>
     <lastmod>2026-12-14T13:22:02+08:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
