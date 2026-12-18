@@ -113,5 +113,5 @@ print(&#39;hello world&#39;) {{&lt; details summary=&#34;查看详情&#34; &gt;}
 作者: 念念
 
 相关链接:
-- https://github.com/SpikeBeboop
+- https://github.com/niancapy
 - https://steamcommunity.com/id/xxnn521/
